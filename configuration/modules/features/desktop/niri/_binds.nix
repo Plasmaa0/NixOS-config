@@ -157,10 +157,7 @@ in {
       action.spawn-sh = "noctalia msg brightness-down eDP-1";
       allow-when-locked = true;
     };
-    "XF86TouchpadToggle" = {
-      action = spawn-cmd scripts.touchpad_toggle;
-      allow-when-locked = true;
-    };
+    "XF86TouchpadToggle".action = {toggle-touchpad = [];};
     "XF86KbdBrightnessUp" = {
       action = spawn-cmd scripts.kb_brightness_up;
       allow-when-locked = true;
