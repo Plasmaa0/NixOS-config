@@ -13,10 +13,5 @@
         log_applied_rule = true;
       };
     };
-
-    # https://github.com/CachyOS/ananicy-rules/issues/207
-    systemd.services.ananicy-cpp = {
-      serviceConfig.Delegate = true;
-    };
   };
 }
