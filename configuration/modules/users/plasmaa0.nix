@@ -12,6 +12,7 @@
       kanshi
       cli-utils-common
       cli-editor-helix
+      cli-editor-mitos
       cli-editor-markdown-oxide
       cli-shell-fish
       cli-shell-starship

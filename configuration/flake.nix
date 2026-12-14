@@ -62,6 +62,7 @@
       url = "github:elio-fm/elio";
       # inputs.nixpkgs.follows = "nixpkgs";
     };
+    mitos.url = "github:mitos-editor/mitos";
   };
 
   outputs = inputs: let
