@@ -19,7 +19,6 @@
         droid-sans-mono
         jetbrains-mono
         fantasque-sans-mono
-        lilex
       ]);
     # see also configuration/modules/features/stylix/stylix.nix
     fonts = {
@@ -28,8 +27,8 @@
         defaultFonts = {
           emoji = ["Noto Color Emoji" "OpenMoji Color"];
           serif = ["IosevkaTermSlab Nerd Font"];
-          sansSerif = ["Lilex Nerd Font Propo"];
-          monospace = ["Lilex Nerd Font Mono"];
+          sansSerif = ["Iosevka Nerd Font"];
+          monospace = ["IosevkaTerm Nerd Font"];
         };
       };
     };

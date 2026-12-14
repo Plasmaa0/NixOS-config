@@ -41,12 +41,13 @@
       application-browser-qutebrowser
       application-editor-vscode
       application-editor-texstudio
-      application-editor-xournalpp
+      # application-editor-xournalpp
       application-games-minecraft
       application-media-obs
       application-media-vlc
       application-media-zathura
       application-media-easyeffects
+      application-media-digikam
       application-media-kdenlive
       application-music-rmpc
       # application-music-yandex-music
@@ -94,7 +95,7 @@
       gimp
       darktable
       # mindustry
-      nvtopPackages.full
+      nvtop
       aria2
       rura
       heroic
