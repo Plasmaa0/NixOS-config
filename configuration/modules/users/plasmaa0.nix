@@ -133,6 +133,7 @@
         ".password-store"
         ".cache/dconf"
         ".config/pulse"
+        ".local/state/wireplumber"
         ".config/Throne"
         ".local/share/applications"
         ".local/share/Steam"
