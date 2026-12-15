@@ -11,7 +11,7 @@
     home.packages = [handy pkgs.wtype pkgs.wl-clipboard];
     programs.niri.settings = {
       spawn-at-startup = [{argv = ["${handy-exe}" "--start-hidden"];}];
-      binds."Mod+Shift+F23".action = {spawn-sh = "${handy-exe} --toggle-transcription";};
+      binds."Mod+Shift+XF86Assistant".action = {spawn-sh = "${handy-exe} --toggle-transcription";};
     };
   };
 }
