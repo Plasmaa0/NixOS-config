@@ -136,6 +136,7 @@
         ".local/state/wireplumber"
         ".config/Throne"
         ".local/share/applications"
+        ".local/share/networkmanagement"
         ".local/share/Steam"
         ".local/share/CKAN"
         ".steam"
