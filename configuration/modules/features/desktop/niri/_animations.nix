@@ -16,7 +16,7 @@
       enable = true;
       kind = {
         easing = {
-          duration-ms = 200;
+          duration-ms = 300;
           curve = "linear";
         };
       };
@@ -57,7 +57,7 @@
       enable = true;
       kind = {
         easing = {
-          duration-ms = 200;
+          duration-ms = 300;
           curve = "linear";
         };
       };
