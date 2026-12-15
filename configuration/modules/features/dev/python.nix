@@ -14,6 +14,11 @@
             scipy
             seaborn
             pandas
+            # Noctalia wallpaper_depth plugin: on NixOS it imports numpy,
+            # onnxruntime and PIL from the system python3 instead of making a
+            # venv (onnxruntime wheels are not FHS-venv compatible).
+            onnxruntime
+            pillow
           ]))
     ];
   };
