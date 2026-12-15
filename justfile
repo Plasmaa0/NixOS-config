@@ -94,6 +94,11 @@ all-checks: format check_dead lint
     just rebuild-boot-specific {{ host }}
     echo "{{ GREEN + INVERT }}Update done!{{ NORMAL }}"
 
+# Sync Noctalia GUI overrides into repo config.toml
+[group('util')]
+@sync-noctalia:
+    python3 {{ justfile_directory() }}/configuration/modules/features/desktop/noctalia/sync_state.py
+
 # List available hosts
 [group('util')]
 @listHosts:
